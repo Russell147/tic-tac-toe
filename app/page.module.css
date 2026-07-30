@@ -1,0 +1,57 @@
+.container {
+  text-align: center;
+  color: white;
+}
+
+.container h1 {
+  margin-bottom: 15px;
+  font-size: 50px;
+}
+
+.status {
+  margin-bottom: 25px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.cell {
+  width: 120px;
+  height: 120px;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  transition: 0.3s;
+}
+
+.cell:hover {
+  background: #dbeafe;
+  transform: scale(1.05);
+}
+
+.winner {
+  background: #22c55e !important;
+  color: white;
+}
+
+.restart {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.restart:hover {
+  background: #1d4ed8;
+}
